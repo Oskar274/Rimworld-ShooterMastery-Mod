@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<StatDef>
+		<defName>ShooterMastery_Handling</defName>
+		<label>weapon control mastery</label>
+		<description>Multiplies weapon handling after everything else. Grows with Shooting above level 10. Damaged hands take it away.</description>
+		<category>PawnCombat</category>
+		<displayPriorityInCategory>51</displayPriorityInCategory>
+		<defaultBaseValue>1</defaultBaseValue>
+		<minValue>1</minValue>
+		<maxValue>3</maxValue>
+		<toStringStyle>PercentZero</toStringStyle>
+		<neverDisabled>true</neverDisabled>
+		<showOnAnimals>false</showOnAnimals>
+		<showOnMechanoids>false</showOnMechanoids>
+		<skillNeedFactors>
+			<li Class="SkillNeed_Direct">
+				<skill>Shooting</skill>
+				<valuesPerLevel>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1.04</li>
+					<li>1.08</li>
+					<li>1.12</li>
+					<li>1.16</li>
+					<li>1.2</li>
+					<li>1.26</li>
+					<li>1.32</li>
+					<li>1.38</li>
+					<li>1.44</li>
+					<li>1.5</li>
+				</valuesPerLevel>
+			</li>
+		</skillNeedFactors>
+		<capacityOffsets>
+			<li>
+				<capacity>Manipulation</capacity>
+				<scale>1</scale>
+				<max>1</max>
+			</li>
+		</capacityOffsets>
+	</StatDef>
+
+	<StatDef>
+		<defName>ShooterMastery_Aiming</defName>
+		<label>marksman mastery</label>
+		<description>Multiplies aiming accuracy after everything else. Grows with Shooting above level 10. Damaged sight takes it away.</description>
+		<category>PawnCombat</category>
+		<displayPriorityInCategory>50</displayPriorityInCategory>
+		<defaultBaseValue>1</defaultBaseValue>
+		<minValue>1</minValue>
+		<maxValue>3</maxValue>
+		<toStringStyle>PercentZero</toStringStyle>
+		<neverDisabled>true</neverDisabled>
+		<showOnAnimals>false</showOnAnimals>
+		<showOnMechanoids>false</showOnMechanoids>
+		<skillNeedFactors>
+			<li Class="SkillNeed_Direct">
+				<skill>Shooting</skill>
+				<valuesPerLevel>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1.026</li>
+					<li>1.052</li>
+					<li>1.078</li>
+					<li>1.104</li>
+					<li>1.13</li>
+					<li>1.174</li>
+					<li>1.218</li>
+					<li>1.262</li>
+					<li>1.306</li>
+					<li>1.35</li>
+				</valuesPerLevel>
+			</li>
+		</skillNeedFactors>
+		<capacityOffsets>
+			<li>
+				<capacity>Sight</capacity>
+				<scale>1</scale>
+				<max>1</max>
+			</li>
+		</capacityOffsets>
+	</StatDef>
+
+	<StatDef>
+		<defName>ShooterMastery_AimTime</defName>
+		<label>aiming time mastery</label>
+		<description>Multiplies aiming time after everything else, including the extra time Combat Extended spends on aimed shots. Drops with Shooting above level 10.</description>
+		<category>PawnCombat</category>
+		<displayPriorityInCategory>49</displayPriorityInCategory>
+		<defaultBaseValue>1</defaultBaseValue>
+		<minValue>0.1</minValue>
+		<maxValue>1</maxValue>
+		<toStringStyle>PercentZero</toStringStyle>
+		<neverDisabled>true</neverDisabled>
+		<showOnAnimals>false</showOnAnimals>
+		<showOnMechanoids>false</showOnMechanoids>
+		<skillNeedFactors>
+			<li Class="SkillNeed_Direct">
+				<skill>Shooting</skill>
+				<valuesPerLevel>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>1</li>
+					<li>0.96</li>
+					<li>0.92</li>
+					<li>0.88</li>
+					<li>0.84</li>
+					<li>0.8</li>
+					<li>0.74</li>
+					<li>0.68</li>
+					<li>0.62</li>
+					<li>0.56</li>
+					<li>0.5</li>
+				</valuesPerLevel>
+			</li>
+		</skillNeedFactors>
+	</StatDef>
+
+</Defs>

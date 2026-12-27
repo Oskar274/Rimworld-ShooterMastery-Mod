@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ShooterMastery_Handling.label>мастерство владения оружием</ShooterMastery_Handling.label>
+	<ShooterMastery_Handling.description>Умножает владение оружием после всех остальных поправок. Растёт с навыком стрельбы выше 10. Повреждённые руки его отнимают.</ShooterMastery_Handling.description>
+	<ShooterMastery_Aiming.label>мастерство меткости</ShooterMastery_Aiming.label>
+	<ShooterMastery_Aiming.description>Умножает точность прицеливания после всех остальных поправок. Растёт с навыком стрельбы выше 10. Повреждённое зрение его отнимает.</ShooterMastery_Aiming.description>
+	<ShooterMastery_AimTime.label>мастерство быстрого прицеливания</ShooterMastery_AimTime.label>
+	<ShooterMastery_AimTime.description>Умножает время прицеливания, включая дополнительное время прицельного выстрела Combat Extended. Падает с навыком стрельбы выше 10.</ShooterMastery_AimTime.description>
+</LanguageData>

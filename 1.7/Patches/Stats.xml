@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/StatDef[defName="ShootingAccuracyPawn"]/postProcessStatFactors</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/StatDef[defName="ShootingAccuracyPawn"]/postProcessStatFactors</xpath>
+			<value>
+				<li>ShooterMastery_Handling</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/StatDef[defName="ShootingAccuracyPawn"]</xpath>
+			<value>
+				<postProcessStatFactors>
+					<li>ShooterMastery_Handling</li>
+				</postProcessStatFactors>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/StatDef[defName="AimingAccuracy"]/postProcessStatFactors</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/StatDef[defName="AimingAccuracy"]/postProcessStatFactors</xpath>
+			<value>
+				<li>ShooterMastery_Aiming</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/StatDef[defName="AimingAccuracy"]</xpath>
+			<value>
+				<postProcessStatFactors>
+					<li>ShooterMastery_Aiming</li>
+				</postProcessStatFactors>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/StatDef[defName="AimingDelayFactor"]/postProcessStatFactors</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/StatDef[defName="AimingDelayFactor"]/postProcessStatFactors</xpath>
+			<value>
+				<li>ShooterMastery_AimTime</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/StatDef[defName="AimingDelayFactor"]</xpath>
+			<value>
+				<postProcessStatFactors>
+					<li>ShooterMastery_AimTime</li>
+				</postProcessStatFactors>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>
