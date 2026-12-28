@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ShooterMastery_Settings>Майстерність стрільця</ShooterMastery_Settings>
+	<ShooterMastery_MobileReload>Перезаряджання на бігу</ShooterMastery_MobileReload>
+	<ShooterMastery_MobileReloadTip>Бійці з навичкою стрільби від 15 продовжують перезаряджатися на ходу. Якщо вимкнути, рух перериває перезаряджання, як у Combat Extended.</ShooterMastery_MobileReloadTip>
+	<ShooterMastery_MobileReloadSpeed>Швидкість перезаряджання на бігу: {0}</ShooterMastery_MobileReloadSpeed>
+	<ShooterMastery_MobileReloadSpeedTip>100% — звичайне значення. Швидше, ніж стоячи, перезаряджання на бігу не стане.</ShooterMastery_MobileReloadSpeedTip>
+	<ShooterMastery_MobileReloadPreview>Порівняно з перезаряджанням стоячи: за навички 15 довше у {0} раза, за навички 20 — у {1} раза.</ShooterMastery_MobileReloadPreview>
+	<ShooterMastery_FromSettings>Налаштування мода</ShooterMastery_FromSettings>
+</LanguageData>

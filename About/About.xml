@@ -3,13 +3,15 @@
 	<name>Shooter Mastery (Combat Extended)</name>
 	<author>Oskar</author>
 	<packageId>oskar.shootermastery.ce</packageId>
-	<modVersion>0.3.0</modVersion>
+	<modVersion>0.3.1</modVersion>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>Навык стрельбы наконец решает. До 10 уровня всё как в Combat Extended, дальше бойцы быстро становятся опаснее: меньше раскачка и отдача, быстрее прицеливание, точнее упреждение. С 15 уровня боец умеет перезаряжаться на бегу. Действует на всех: колонистов, союзников и врагов.
+	<description>Навичка стрільби нарешті вирішує. До 10 рівня все як у Combat Extended, далі бійці швидко стають небезпечнішими: менші розгойдування й віддача, швидше прицілювання, точніше випередження. З 15 рівня боєць уміє перезаряджатися на бігу. Діє на всіх: колоністів, союзників і ворогів.
 
-Shooting skill finally matters. Up to level 10 nothing changes from Combat Extended. Above that sway, recoil, aiming time and target leading improve sharply. From level 15 shooters can reload on the move. Applies to everyone, enemies included.</description>
+Shooting skill finally matters. Up to level 10 nothing changes from Combat Extended. Above that sway, recoil, aiming time and target leading improve sharply. From level 15 shooters can reload on the move. Applies to everyone, enemies included.
+
+Навык стрельбы наконец решает. До 10 уровня всё как в Combat Extended, дальше бойцы быстро становятся опаснее: меньше раскачка и отдача, быстрее прицеливание, точнее упреждение. С 15 уровня боец умеет перезаряжаться на бегу. Действует на всех: колонистов, союзников и врагов.</description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>

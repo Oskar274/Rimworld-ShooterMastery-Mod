@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ShooterMastery_Handling.label>майстерність володіння зброєю</ShooterMastery_Handling.label>
+	<ShooterMastery_Handling.description>Множить володіння зброєю після всіх інших поправок. Зростає з навичкою стрільби понад 10. Пошкоджені руки його забирають.</ShooterMastery_Handling.description>
+	<ShooterMastery_Aiming.label>майстерність влучності</ShooterMastery_Aiming.label>
+	<ShooterMastery_Aiming.description>Множить точність прицілювання після всіх інших поправок. Зростає з навичкою стрільби понад 10. Пошкоджений зір її забирає.</ShooterMastery_Aiming.description>
+	<ShooterMastery_AimTime.label>майстерність швидкого прицілювання</ShooterMastery_AimTime.label>
+	<ShooterMastery_AimTime.description>Множить час прицілювання, зокрема додатковий час прицільного пострілу Combat Extended. Зменшується з навичкою стрільби понад 10.</ShooterMastery_AimTime.description>
+	<ShooterMastery_MobileReload.label>швидкість перезаряджання на бігу</ShooterMastery_MobileReload.label>
+	<ShooterMastery_MobileReload.description>Наскільки швидко боєць перезаряджається на ходу порівняно з перезаряджанням стоячи. За 0% для перезаряджання треба зупинитися. Доступно з навички стрільби 15.</ShooterMastery_MobileReload.description>
+</LanguageData>
