@@ -6,6 +6,7 @@
 
 - До 10 уровня всё как в Combat Extended.
 - Выше 10 быстро падают раскачка, отдача и время прицеливания, точнее становится упреждение.
+- С 15 уровня боец умеет перезаряжаться на бегу.
 - Действует на всех людей, включая врагов.
 
 **Установка:** скопируйте мод в папку `RimWorld/Mods/ShooterMastery` и включите его ниже Harmony и Combat Extended.
@@ -16,6 +17,7 @@ A mod for RimWorld 1.7 and [Combat Extended](https://github.com/CombatExtended-C
 
 - Up to level 10 everything works as in Combat Extended.
 - Above level 10 sway, recoil and aiming time drop quickly, and target leading improves.
+- From level 15 shooters can reload on the move.
 - Applies to all humans, enemies included.
 
 **Installation:** copy the mod to `RimWorld/Mods/ShooterMastery` and enable it below Harmony and Combat Extended.

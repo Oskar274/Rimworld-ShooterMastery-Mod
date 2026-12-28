@@ -19,6 +19,7 @@ public static class Startup
 public static class MasteryStatDefOf
 {
     public static StatDef ShooterMastery_AimTime;
+    public static StatDef ShooterMastery_MobileReload;
 
     static MasteryStatDefOf()
     {

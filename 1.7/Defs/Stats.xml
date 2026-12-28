@@ -144,4 +144,48 @@
 		</skillNeedFactors>
 	</StatDef>
 
+	<StatDef>
+		<defName>ShooterMastery_MobileReload</defName>
+		<label>reload speed on the move</label>
+		<description>How fast this person reloads while moving, compared to standing still. At 0% they have to stop to reload. Available from Shooting 15.</description>
+		<category>PawnCombat</category>
+		<displayPriorityInCategory>48</displayPriorityInCategory>
+		<defaultBaseValue>1</defaultBaseValue>
+		<minValue>0</minValue>
+		<maxValue>1</maxValue>
+		<toStringStyle>PercentZero</toStringStyle>
+		<neverDisabled>true</neverDisabled>
+		<showOnAnimals>false</showOnAnimals>
+		<showOnMechanoids>false</showOnMechanoids>
+		<noSkillFactor>0</noSkillFactor>
+		<skillNeedFactors>
+			<li Class="SkillNeed_Direct">
+				<skill>Shooting</skill>
+				<valuesPerLevel>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0</li>
+					<li>0.333</li>
+					<li>0.37</li>
+					<li>0.417</li>
+					<li>0.476</li>
+					<li>0.556</li>
+					<li>0.667</li>
+				</valuesPerLevel>
+			</li>
+		</skillNeedFactors>
+	</StatDef>
+
 </Defs>

@@ -6,4 +6,6 @@
 	<ShooterMastery_Aiming.description>Умножает точность прицеливания после всех остальных поправок. Растёт с навыком стрельбы выше 10. Повреждённое зрение его отнимает.</ShooterMastery_Aiming.description>
 	<ShooterMastery_AimTime.label>мастерство быстрого прицеливания</ShooterMastery_AimTime.label>
 	<ShooterMastery_AimTime.description>Умножает время прицеливания, включая дополнительное время прицельного выстрела Combat Extended. Падает с навыком стрельбы выше 10.</ShooterMastery_AimTime.description>
+	<ShooterMastery_MobileReload.label>скорость перезарядки на бегу</ShooterMastery_MobileReload.label>
+	<ShooterMastery_MobileReload.description>Насколько быстро боец перезаряжается на ходу по сравнению с перезарядкой стоя. При 0% для перезарядки нужно остановиться. Доступно с навыка стрельбы 15.</ShooterMastery_MobileReload.description>
 </LanguageData>
