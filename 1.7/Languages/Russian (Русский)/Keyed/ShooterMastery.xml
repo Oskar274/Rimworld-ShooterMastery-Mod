@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ShooterMastery_Settings>Мастерство стрелка</ShooterMastery_Settings>
+	<ShooterMastery_MobileReload>Перезарядка на бегу</ShooterMastery_MobileReload>
+	<ShooterMastery_MobileReloadTip>Бойцы с навыком стрельбы от 15 продолжают перезаряжаться на ходу. Если выключить, движение прерывает перезарядку, как в Combat Extended.</ShooterMastery_MobileReloadTip>
+	<ShooterMastery_MobileReloadSpeed>Скорость перезарядки на бегу: {0}</ShooterMastery_MobileReloadSpeed>
+	<ShooterMastery_MobileReloadSpeedTip>100% — обычное значение. Быстрее, чем стоя, перезарядка на бегу не станет.</ShooterMastery_MobileReloadSpeedTip>
+	<ShooterMastery_MobileReloadPreview>По сравнению с перезарядкой стоя: при навыке 15 дольше в {0} раза, при навыке 20 — в {1} раза.</ShooterMastery_MobileReloadPreview>
+	<ShooterMastery_FromSettings>Настройки мода</ShooterMastery_FromSettings>
+</LanguageData>

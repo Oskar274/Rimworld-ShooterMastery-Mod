@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.0 — 2026-12-28
+
+### Changes
+- Mod settings window.
+- "Reload on the move" checkbox turns the feature on or off.
+- Slider for reload speed on the move, 50–200%. It is never faster than reloading while standing.
+- Translated settings text.
+
+### Изменения
+- Окно настроек мода «Мастерство стрелка».
+- Флажок «Перезарядка на бегу»: включает и выключает её целиком.
+- Ползунок скорости перезарядки на бегу, 50–200%. Быстрее, чем стоя, она не становится.
+- Перевод текста настроек.
+
 ## 0.2.0 — 2026-12-28
 
 ### Changes

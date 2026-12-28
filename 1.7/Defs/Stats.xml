@@ -157,6 +157,9 @@
 		<neverDisabled>true</neverDisabled>
 		<showOnAnimals>false</showOnAnimals>
 		<showOnMechanoids>false</showOnMechanoids>
+		<parts>
+			<li Class="ShooterMastery.StatPart_MobileReloadSetting" />
+		</parts>
 		<noSkillFactor>0</noSkillFactor>
 		<skillNeedFactors>
 			<li Class="SkillNeed_Direct">

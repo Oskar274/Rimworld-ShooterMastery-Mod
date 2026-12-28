@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ShooterMastery_Settings>Shooter Mastery</ShooterMastery_Settings>
+	<ShooterMastery_MobileReload>Reload on the move</ShooterMastery_MobileReload>
+	<ShooterMastery_MobileReloadTip>Pawns with Shooting 15 or higher keep reloading while they move. When off, moving interrupts a reload as in Combat Extended.</ShooterMastery_MobileReloadTip>
+	<ShooterMastery_MobileReloadSpeed>Reload speed on the move: {0}</ShooterMastery_MobileReloadSpeed>
+	<ShooterMastery_MobileReloadSpeedTip>100% is the default. It is never faster than reloading while standing still.</ShooterMastery_MobileReloadSpeedTip>
+	<ShooterMastery_MobileReloadPreview>Compared to standing still, reloading takes x{0} as long at Shooting 15 and x{1} at Shooting 20.</ShooterMastery_MobileReloadPreview>
+	<ShooterMastery_FromSettings>Mod settings</ShooterMastery_FromSettings>
+</LanguageData>
